@@ -9,10 +9,10 @@ copy-spl-cache:
 	cp ~/sw/spl/.cache/*.js lib/spl/.cache
 
 update-spl:
-	(cd ~/sw/spl/ts ; make dist)
+	(cd ~/sw/spl/interpreter ; make dist)
 	cp ~/sw/spl/dist/sl.js lib/spl/dist
 	cp ~/sw/spl/Package/Meta/PackageIndex.sl lib/spl/Package/Meta/
-	cp ~/sw/spl/config/preferences.json lib/spl/config
+	cp ~/sw/spl/data/config/preferences.json lib/spl/config
 	make copy-spl-cache
 
 clear-cache:
