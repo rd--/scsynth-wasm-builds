@@ -3,7 +3,7 @@
 [
 	'Behaviour-Adverb'
 	'Behaviour-Apl'
-	'Behaviour-Block'
+	'Behaviour-Function'
 	'Behaviour-HashFunction'
 	'Behaviour-Piecewise'
 	'Behaviour-Prototype'
@@ -96,6 +96,7 @@
 	'Collection-WeightedData'
 	'Exception-Error'
 	'Exception-Missing'
+	'Geometry-AnnotatedGeometry'
 	'Geometry-Annulus'
 	'Geometry-Arc'
 	'Geometry-AxonometricProjection'
@@ -260,6 +261,7 @@
 	'Number-Quaternion'
 	'Number-Real'
 	'Number-Residue'
+	'Number-SmallInteger'
 	'ProbabilityDistribution-ArcSinDistribution'
 	'ProbabilityDistribution-BernoulliDistribution'
 	'ProbabilityDistribution-BetaBinomialDistribution'
@@ -382,8 +384,8 @@
 	'SmallKansas-Workspace'
 	'SmallKansas-WorldMenu'
 	'Sound-Wavetable'
-	'Stream-BlockStream'
 	'Stream-CollectionStream'
+	'Stream-FunctionStream'
 	'Stream-Iterator'
 	'Stream-Stream'
 	'SuperCollider-ContinuousEvent'
@@ -449,4 +451,4 @@
 	'Time-Duration'
 	'Time-TimeInterval'
 	'Time-TimeStamp'
-].primitiveReadLocalPackages
+].readLocalPackages

@@ -6,7 +6,7 @@ update-jssc3:
 	cp ~/sw/jssc3/dist/jssc3.js lib/jssc3/dist
 
 copy-spl-cache:
-	cp ~/sw/spl/.cache/*.js lib/spl/.cache
+	cp ~/sw/spl/.cache/integer/*.js lib/spl/.cache
 
 update-spl:
 	(cd ~/sw/spl/interpreter ; make dist)
